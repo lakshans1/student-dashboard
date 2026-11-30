@@ -1,16 +1,61 @@
-# React + Vite
+# Student Dashboard – React Router
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple student dashboard application developed using React and React Router as part of my university practical studies.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Home, Profile and Settings pages
+- Programmatic navigation using useNavigate()
+- Client-side routing
+- Reusable functional components
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- JavaScript
+- React Router DOM
+- Vite
+- HTML and CSS
 
-## Expanding the ESLint configuration
+## Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+src/
+├── Home.jsx
+├── Profile.jsx
+├── Settings.jsx
+├── App.jsx
+└── main.jsx
+```
+
+## Getting Started
+
+Install the project dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Learning Outcomes
+
+- Understanding React Router
+- Implementing client-side navigation
+- Using the useNavigate hook
+- Organizing React functional components
+
+## Academic Information
+
+- Module: SWT 22022 – Practical for Internet Application Development
+- Lab Sheet: 06
+- Faculty of Technology
+- South Eastern University of Sri Lanka
+
+## Project Status
+
+In Progress – React Context and Theme Switcher will be implemented next.
